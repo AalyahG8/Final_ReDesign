@@ -1,0 +1,408 @@
+/*Aalyah Gallegos
+May 14, 2026*/
+
+/* CSS Reset */
+body, header, nav, main, footer, img, h1 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/*Background Color*/
+body {
+  background-color: #0C090D;
+}
+
+/*Style Rule Navigation Bar*/
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F9C22E;
+    overflow: hidden;
+    font-family: "Dosis", Arial, sans-serif;
+    height: 100px;
+}
+.nav a {
+  float: left;
+  color: #0C090D;
+  text-align: left;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 25px;
+}
+.nav a:hover {
+  background-color: #53B3CB;
+  color: #fff;
+}
+
+.nav img {
+  width: 98px;
+  height: 70px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+/*Style Rules for Header*/
+.tab-desk {
+  position: relative;
+  text-align: center;
+  color: #F9C22E;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+}
+
+.tab-desk a {
+  color: #F9C22E;
+  font-size: 70px;
+}
+
+.centered {
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  transform: translate(-20%, -15%);
+  padding-left: 450px;
+  padding-right: 450px;
+}
+
+.btn-centered {
+  position: absolute;
+  top: 70%;
+  left: 42.5%;
+  transform: translate(-70%, -42.5%);
+}
+  
+/*Style Rule for Index Main Button*/
+
+div.gall-bttn {
+  border: 20px solid #F9C22E;
+  background-color: #F9C22E;
+}
+
+div.gall-bttn:hover {
+  border: 1px solid #53B3CB;
+  background-color: #53B3CB;
+}
+
+div.gall-bttn img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 50px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 10px;
+  float: left;
+  width: 500px;
+  position: relative;
+  margin: 0;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.column {
+  float: left;
+  width: 33.33%;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.bttn {
+  font-family: "Dosis", Arial, sans-serif;
+  background-color: #0C090D;
+  font-weight: bold;
+  color: white;
+  padding: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  position: relative;
+  margin: 0;
+  top: 11%;
+  left: 30%;
+  -ms-transform: translate(-11%, -30%);
+  transform: translate(-11%, -30%);
+}
+
+/*Style Rule for Sponser Images*/
+
+.spon-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+}
+
+/*Style for Get Involved Buttons*/
+.box {
+  display: flex;
+}
+
+.content {
+  flex: 50%;
+  background-color: #F9C22E;
+  border: 1px solid #53B3CB;
+}
+
+.bttn-edit {
+  background-color: #0C090D;
+  color: white;
+  padding: 30px;
+  font-size: 25px;
+  cursor: pointer;
+  position: relative;
+  margin: 0;
+  top: 20%;
+  left: 20%;
+  -ms-transform: translate(-20%, -20%);
+  transform: translate(-20%, -20%);
+}
+
+/*Style Rule for Words and Headers*/
+p {
+  color: #fff;
+  text-align: center;
+  font-family: "Dosis", Arial, sans-serif;
+  font-size: 40px;
+}
+
+p.copyright {
+  color: #0C090D;
+  text-align: center;
+  font-family: "Dosis", Arial, sans-serif;
+  font-size: 20px;
+}
+
+p.phone-number {
+  color: #0C090D;
+  text-align: center;
+  font-family: "Dosis", Arial, sans-serif;
+  font-size: 20px;
+}
+
+p.contact {
+  color: #0C090D;
+  text-align: center;
+  font-family: "Dosis", Arial, sans-serif;
+  font-size: 20px;
+}
+
+h1 {
+  color: #F9C22E;
+  text-align: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 60px;
+}
+
+h2 {
+  color: #F9C22E;
+  text-align: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 70px;
+}
+
+h3 {
+  color: #0C090D;
+  text-align: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 30px;
+}
+
+.desc {
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 30px;
+  text-align: center;
+  color: #0C090D;
+}
+
+h3.edit {
+  color: #0C090D;
+  text-align: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 40px;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    font-family: "Dosis", Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.tb-center {
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+table, th, td {
+  border: 5px solid black;
+  border-collapse: collapse;
+  color: #fff;
+  padding: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+th {
+  background-color: #F9C22E;
+  color: #0C090D;
+  text-align: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 30px;
+}
+
+tr {
+  background-color: #F9C22E;
+}
+
+td {
+  color:#0C090D;
+  text-align: center;
+  font-family: "Dosis", Arial, sans-serif;
+  font-size: 20px;
+}
+
+tr:nth-child(even) {
+  background-color: #f8dd96;
+}
+
+label {
+  color: #0C090D;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-size: 30px;
+}
+
+input, option {
+  font-family: "Dosis", Arial, sans-serif;
+}
+
+/*Style Rules for Form*/
+input[type=text], select, textarea {
+  width: 100%; /* Full width */
+  padding: 12px; /* Some padding */ 
+  border: 1px solid #ccc; /* Gray border */
+  border-radius: 4px; /* Rounded borders */
+  box-sizing: border-box; /* Make sure that padding and width stays in place */
+  margin-top: 6px; /* Add a top margin */
+  margin-bottom: 16px; /* Bottom margin */
+  resize: vertical /* Allow the user to vertically resize the textarea (not horizontally) */
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #0C090D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: x-large;
+}
+
+input[type=submit]:hover {
+  background-color: #fff;
+}
+
+.form-container {
+  border-radius: 5px;
+  background-color: #fff;
+  padding: 20px;
+}
+
+.form {
+  background-color: #F9C22E;
+  border: 30px solid #F9C22E;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+/* Style Rules for Footer Content */
+footer{ 
+    text-align: center;
+    font-size: 0.85em;
+    background-color: #F9C22E;
+    color: #0C090D;
+    padding: 1% 0;    
+}
+
+footer a {
+    color: #0C090D;
+    text-decoration: none;
+}
+
+.row {
+  display: flex;
+}
+
+.column {
+  flex: 50%;
+}
+
+.donate-btn {
+  font-family: "Dosis", Arial, sans-serif;
+  background-color: #0C090D;
+  color: white;
+  padding: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.badge img {
+  width: 190px;
+  height: 190px;
+}
+
+.social img {
+  width: 70px;
+  height: 70px;
+
+}
+
+.logo img {
+  position: center;
+  width: 300px;
+  height: 300px;
+}
+
+
+
+
